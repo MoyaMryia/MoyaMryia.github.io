@@ -6,9 +6,9 @@ order: 4
 
 ## 关于我
 
-MoyaMryia，南京大学集成电路学院 2025 级本科生。兴趣在系统软件、边缘推理和复古硬件。
+MoyaMryia，南京大学集成电路学院 2025 级本科生。
 
-代码都在 [GitHub](https://github.com/MoyaMryia)，随笔发在这个站上。
+代码位于 [GitHub](https://github.com/MoyaMryia)，随笔发在这个站上。
 
 ## 项目
 
@@ -20,7 +20,7 @@ MoyaMryia，南京大学集成电路学院 2025 级本科生。兴趣在系统�
 
 更多见 [仓库列表](https://github.com/MoyaMryia?tab=repositories)。
 
-## 联系
+## 联系方式
 
 - GitHub: [MoyaMryia](https://github.com/MoyaMryia)
 - X: [@MoyaMryia](https://x.com/MoyaMryia)
